@@ -51,7 +51,7 @@ The backend project is maintained in the companion repository: [Instagram Backen
 
 ## Repository layout
 
-The React app's root-level `package.json` and `src/` directory are the primary run target. A nested `insta_frontend/` copy is also present in this repository; the commands above intentionally use the root-level app.
+The React app's root-level `package.json`, `package-lock.json`, `public/`, and `src/` directory are the single application entry point. The duplicate nested `insta_frontend/` copy was removed from the portfolio-cleanup branch.
 
 ## Testing status
 
