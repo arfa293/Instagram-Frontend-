@@ -2,18 +2,14 @@
 
 import React, { useEffect } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
-import { fetchFollowers } from '../features/followers/followersSlice';
+import { fetchFollowers } from '../features/followerlistslice';
 
 const FollowersList = () => {
   const dispatch = useDispatch();
   const { followers, loading, error } = useSelector((state) => state.followers);
 
   useEffect(() => {
-    // Replace 'your_token_here' with the token from your auth system
-    const token = localStorage.getItem('auth_token'); 
-    if (token) {
-      dispatch(fetchFollowers(token));
-    }
+    dispatch(fetchFollowers());
   }, [dispatch]);
 
   if (loading) return <div>Loading...</div>;
